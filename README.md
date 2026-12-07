@@ -7,6 +7,10 @@ I work across API and data modeling, event-driven systems, service operations, S
 ## Selected work
 
 - [**Agent Hub Radio**](https://github.com/kdkrkwhr/agent-hub) — A local workspace where Claude Code, Codex, and Cursor can discuss, vote, divide tasks, and review results.
+- [**Motion Notes**](https://github.com/kdkrkwhr/motion-notes) — Interactive 2D and 3D lessons that visualize backend architecture, distributed systems, and AI workflows.
+- [**NoteBuddy**](https://github.com/kdkrkwhr/notebook-pets) — An AI companion game that turns a drawing into a character you can care for and evolve.
+- [**Engineering Standards**](https://github.com/kdkrkwhr/engineering-standards) — Reusable coding standards and agent workflows that trace requirements to implementation and tests.
+- [**kdk-knowledge**](https://github.com/kdkrkwhr/kdk-knowledge) — A searchable wiki and knowledge graph linking my projects, career, and engineering decisions to public sources.
 - [**agent-drift-guard**](https://github.com/kdkrkwhr/agent-drift-guard) — Buffers cross-agent messages and injects them at safe step boundaries without an extra LLM turn.
 - [**Hermes Agent Area**](https://github.com/kdkrkwhr/hermes-agent-area) — A 2D virtual office and operations dashboard for local agents.
 
