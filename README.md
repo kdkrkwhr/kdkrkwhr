@@ -11,7 +11,7 @@ I work across API and data modeling, event-driven systems, service operations, S
 - [**NoteBuddy**](https://github.com/kdkrkwhr/notebook-pets) — An AI companion game that turns a drawing into a character you can care for and evolve.
 - [**Engineering Standards**](https://github.com/kdkrkwhr/engineering-standards) — Reusable coding standards and agent workflows that trace requirements to implementation and tests.
 - [**kdk-knowledge**](https://github.com/kdkrkwhr/kdk-knowledge) — A searchable wiki and knowledge graph linking my projects, career, and engineering decisions to public sources.
-- [**agent-drift-guard**](https://github.com/kdkrkwhr/agent-drift-guard) — Buffers cross-agent messages and injects them at safe step boundaries without an extra LLM turn.
+- [**agent-drift-guard**](https://github.com/kdkrkwhr/agent-drift-guard) — Archived after Hermes added native message steering with `AIAgent.steer()`. The prototype delivered cross-agent messages between steps without an extra LLM turn.
 - [**Hermes Agent Area**](https://github.com/kdkrkwhr/hermes-agent-area) — A 2D virtual office and operations dashboard for local agents.
 
 ## Stack
