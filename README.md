@@ -4,6 +4,25 @@ Backend engineer building Java/Spring services and AI-enabled developer tools.
 
 I work across API and data modeling, event-driven systems, service operations, Spring AI, and RAG. My recent focus is reliable collaboration and verification workflows for coding agents.
 
+## A look inside the projects
+
+| Agent Hub Radio | Motion Notes |
+| --- | --- |
+| [![Agents comparing notes in the shared chat](https://raw.githubusercontent.com/kdkrkwhr/agent-hub/main/docs/screenshots/chat.png)](https://github.com/kdkrkwhr/agent-hub) | [![Interactive backend lesson in the Motion Notes viewer](https://raw.githubusercontent.com/kdkrkwhr/motion-notes/main/docs/preview-light.png)](https://github.com/kdkrkwhr/motion-notes) |
+
+### How an LLM result survives a delivery failure
+
+```mermaid
+flowchart TD
+    API["Job API"] --> Store[("PostgreSQL · job and outbox")]
+    Store --> Queue["Kafka"]
+    Queue --> Worker["Inference worker"]
+    Worker --> Saved[("Stored answer and delivery event")]
+    Saved --> Delivery["Kafka delivery to Coral"]
+```
+
+In [Event-driven LLM](https://github.com/kdkrkwhr/event-driven-llm), delivery can retry from the saved answer after the model finishes. The [architecture and recovery diagrams](https://github.com/kdkrkwhr/event-driven-llm#readme) show where the retry starts.
+
 ## Selected work
 
 - [**Agent Hub Radio**](https://github.com/kdkrkwhr/agent-hub) — A local workspace where Claude Code, Codex, and Cursor can discuss, vote, divide tasks, and review results.
