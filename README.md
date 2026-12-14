@@ -6,12 +6,12 @@ I work across API and data modeling, event-driven systems, service operations, S
 
 ## Selected work
 
-- [**SpecForge**](https://github.com/kdkrkwhr/specforge): Compiles a codebase and local docs into executable, verified task specs with `path:line` evidence for coding agents.
-- [**SpecForge for Jira & Rovo**](https://github.com/kdkrkwhr/specforge-for-jira-rovo): Verifies Jira issues against linked blockers and Confluence docs, then writes approved acceptance criteria and subtasks back.
-- [**Nightshift**](https://github.com/kdkrkwhr/nightshift): An autonomous background coding agent (LangChain Deep Agents + SpecForge) with LangGraph `interrupt()` human approval gates.
-- [**Agent Hub**](https://github.com/kdkrkwhr/agent-hub): A local workspace where Claude Code, Codex, and Cursor can discuss, vote, divide tasks, and review results.
-- [**Motion Notes**](https://github.com/kdkrkwhr/motion-notes): Interactive 2D and 3D lessons that visualize backend architecture, distributed systems, and AI workflows.
-- [**NoteBuddy**](https://github.com/kdkrkwhr/notebook-pets): An AI companion game that turns a drawing into a character you can care for and evolve.
+- [**SpecForge**](https://github.com/kdkrkwhr/specforge): Compiles codebase and docs into verified task specs with `path:line` evidence.
+- [**SpecForge for Jira & Rovo**](https://github.com/kdkrkwhr/specforge-for-jira-rovo): Verifies Jira issues with linked docs and writes approved specs.
+- [**Nightshift**](https://github.com/kdkrkwhr/nightshift): Background coding agent with SpecForge and LangGraph human approval gates.
+- [**Agent Hub**](https://github.com/kdkrkwhr/agent-hub): Local workspace where Claude Code, Codex, and Cursor debate, vote, and review.
+- [**Motion Notes**](https://github.com/kdkrkwhr/motion-notes): Interactive 2D and 3D lessons visualizing backend and distributed systems.
+- [**NoteBuddy**](https://github.com/kdkrkwhr/notebook-pets): AI companion game turning your drawings into evolving characters.
 
 ## Stack
 
